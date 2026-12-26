@@ -15,7 +15,7 @@
     "test:all": "npm run test:cache && npm run test:schemas && npm run test:api-cache && npm run test:rate-limit"
   },
   "dependencies": {
-    "@faker-js/faker": "^9.8.0",
+    "@faker-js/faker": "^10.5.0",
     "@radix-ui/react-select": "^2.2.5",
     "@radix-ui/react-slot": "^1.2.3",
     "@vercel/analytics": "^1.5.0",
